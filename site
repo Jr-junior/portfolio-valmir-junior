@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio Empresarial - Valmir Junior</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #222;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      padding: 80px 20px;
+      text-align: center;
+      background: white;
+    }
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Valmir Junior</div>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Portfólio Empresarial</h1>
+    <p>Transformando tecnologia, processos e inteligência artificial em resultados reais para empresas do mundo inteiro.</p>
+  </section>
+
+  <section id="sobre" class="section">
+    <h2>Sobre Mim</h2>
+    <p>Sou Valmir Junior, especialista em Tecnologia da Informação, automação, inteligência artificial e otimização de processos empresariais. Atuo na criação de soluções estratégicas para empresas que desejam escalar, reduzir custos, ganhar eficiência e modernizar suas operações.</p>
+  </section>
+
+  <section id="servicos" class="section">
+    <h2>Serviços</h2>
+    <div class="services-grid">
+      <div class="card">
+        <h3>Automação com IA</h3>
+        <p>Criação de agentes de automação, fluxos inteligentes e sistemas capazes de reduzir custos e ampliar produtividade.</p>
+      </div>
+      <div class="card">
+        <h3>Consultoria em TI</h3>
+        <p>Diagnóstico, gestão, padronização e estratégias para fortalecer a infraestrutura tecnológica da sua empresa.</p>
+      </div>
+      <div class="card">
+        <h3>Desenvolvimento de Sistemas</h3>
+        <p>Sistemas customizados, integrações e soluções de alta performance para negócios digitais ou físicos.</p>
+      </div>
+      <div class="card">
+        <h3>Sites e Portais Profissionais</h3>
+        <p>Criação de sites empresariais, institucionais e portfólios com design profissional e alta conversão.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="section">
+    <h2>Contato</h2>
+    <p>Email: juniorpc001@gmail.com<br>WhatsApp: (11) 95152-0236<br>Localização: São Paulo - Brasil</p>
+  </section>
+
+  <footer>
+    © 2025 - Portfólio Valmir Junior | Todos os direitos reservados
+  </footer>
+</body>
+</html>
